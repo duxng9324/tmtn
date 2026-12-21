@@ -1,0 +1,7 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+# The repository holds plain static files with no build step, so Netlify
+# publishes the repository root as-is. Add a build command (and a Node
+# version) here once the app's source and package.json are committed.
+[build]
+  publish = "."
